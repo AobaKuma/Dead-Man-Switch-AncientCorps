@@ -21,7 +21,7 @@
   <!-- EN: 2S3M2 "Empero" -->
   <DMS_Gun_Empero.label>2S3M2/NK-30 "帝王"</DMS_Gun_Empero.label>
   <!-- EN: A long-range heavy cannon with a very high muzzle velocity that uses reduced ammunition to ensure indirect fire at close ranges, but still with high accuracy. -->
-  <DMS_Gun_Empero.description>一種砲口初速極高的長距離重型加農砲，在近距離下會使用減裝彈藥來確保曲射，但仍有極高的精度。</DMS_Gun_Empero.description>
+  <DMS_Gun_Empero.description>一種砲口初速極高的長距離重型加農砲，在近距離下會使用減裝彈藥來確保初速不會過快，但仍有極高的精度。</DMS_Gun_Empero.description>
   <!-- EN: 2S3M2 "Empero" -->
   <DMS_Gun_Empero.verbs.Verb_Shoot.label>2S3M2/NK-30 "帝王"</DMS_Gun_Empero.verbs.Verb_Shoot.label>
   
