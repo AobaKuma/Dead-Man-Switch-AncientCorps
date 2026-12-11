@@ -4,7 +4,7 @@
        2.0.0 additions for the 1.7 branch; RimWorld only reads files under DefInjected/<DefType>/. -->
 
   <DMSAC_Mod_Kornet.label>斯圖格納發射具</DMSAC_Mod_Kornet.label>
-  <DMSAC_Mod_Kornet.description>一具 斯圖格納 飛彈發射管鎖在模塊架上，接進車體的射控鏈。攜帶兩枚導引反戰車飛彈；打光之後，這具架子在下一次整備前只是壓艙物。\n\n管子很重、尾焰很大，所以車體要在行走速度與載貨空間上付代價。</DMSAC_Mod_Kornet.description>
+  <DMSAC_Mod_Kornet.description>一具 斯圖格納 導彈發射管鎖在模塊架上，接進車體的射控鏈。攜帶兩枚導引反戰車飛彈；打光之後，這具架子在下一次整備前只是壓艙物。\n\n管子很重、尾焰很大，所以車體要在行走速度與載貨空間上付代價。</DMSAC_Mod_Kornet.description>
   <DMSAC_Mod_SmokePod.label>煙幕火箭倉</DMSAC_Mod_SmokePod.label>
   <DMSAC_Mod_SmokePod.description>五管 73mm 空爆煙霧火箭，用來脫離接觸或掩護推進。煙幕沿射向鋪開，不是繞著車體。</DMSAC_Mod_SmokePod.description>
   <DMSAC_Mod_RocketNest.label>集群火箭巢</DMSAC_Mod_RocketNest.label>
