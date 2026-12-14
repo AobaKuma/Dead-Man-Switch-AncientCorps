@@ -7,9 +7,9 @@
   <DMSAC_APS.description>开启主动防御系统，在短时间内拦截邻近的低速与爆炸投射物</DMSAC_APS.description>
   
   <!-- EN: anti tank missile -->
-  <DMSAC_ATGMLauncher.label>短号导弹</DMSAC_ATGMLauncher.label>
+  <DMSAC_ATGMLauncher.label>斯图格纳导弹</DMSAC_ATGMLauncher.label>
   <!-- EN: Launch an anti tank missile. -->
-  <DMSAC_ATGMLauncher.description>发射机体上安装的一枚9M133"短号"导弹，对目标造成高额穿甲伤害。</DMSAC_ATGMLauncher.description>
+  <DMSAC_ATGMLauncher.description>发射机体上安装的一枚斯图格纳导弹，对目标造成高额穿甲伤害。</DMSAC_ATGMLauncher.description>
  
   <!-- EN: explosive flamer -->
   <DMSAC_ExplosiveFlamer.label>爆破喷焰</DMSAC_ExplosiveFlamer.label>

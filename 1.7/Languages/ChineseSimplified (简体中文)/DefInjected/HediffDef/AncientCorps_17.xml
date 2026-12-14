@@ -3,8 +3,8 @@
   <!-- 2.0.0（1.7 分支）新增內容。RimWorld 只讀 DefInjected/<Def 類型>/ 底下的檔案。
        2.0.0 additions for the 1.7 branch; RimWorld only reads files under DefInjected/<DefType>/. -->
 
-  <DMSAC_Mod_Kornet.label>短号发射具</DMSAC_Mod_Kornet.label>
-  <DMSAC_Mod_Kornet.description>一具 9M133 短号发射管锁在模块架上，接进车体的射控链。携带两枚导引反坦克导弹；打光之后，这具架子在下一次整备前只是压舱物。\n\n管子很重、尾焰很大，所以车体要在行走速度与载货空间上付代价。</DMSAC_Mod_Kornet.description>
+  <DMSAC_Mod_Kornet.label>斯图格纳发射具</DMSAC_Mod_Kornet.label>
+  <DMSAC_Mod_Kornet.description>一具 斯图格纳 导弹发射管锁在模块架上，接进车体的射控链。携带两枚导引反坦克导弹；打光之后，这具架子在下一次整备前只是压舱物。\n\n管子很重、尾焰很大，所以车体要在行走速度与载货空间上付代价。</DMSAC_Mod_Kornet.description>
   <DMSAC_Mod_SmokePod.label>烟幕火箭仓</DMSAC_Mod_SmokePod.label>
   <DMSAC_Mod_SmokePod.description>五管 73mm 空爆烟雾火箭，用来脱离接触或掩护推进。烟幕沿射向铺开，不是绕着车体。</DMSAC_Mod_SmokePod.description>
   <DMSAC_Mod_RocketNest.label>集群火箭巢</DMSAC_Mod_RocketNest.label>

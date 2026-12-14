@@ -7,9 +7,9 @@
   <DMSAC_APS.description>激活機體上的隨動式防禦系統，這種高度耗能且反應速度極快的主動防禦系統能在啟動期間內攔截鄰近的低速與爆炸投射物。</DMSAC_APS.description>
   
   <!-- EN: anti tank missile -->
-  <DMSAC_ATGMLauncher.label>短號導彈</DMSAC_ATGMLauncher.label>
+  <DMSAC_ATGMLauncher.label>斯圖格納導彈</DMSAC_ATGMLauncher.label>
   <!-- EN: Launch an anti tank missile. -->
-  <DMSAC_ATGMLauncher.description>發射安裝在機體上的9M133"短號"導彈，對目標造成高額穿甲傷害。</DMSAC_ATGMLauncher.description>
+  <DMSAC_ATGMLauncher.description>發射安裝在機體上的斯圖格納導彈，對目標造成高額穿甲傷害。</DMSAC_ATGMLauncher.description>
   
   <!-- EN: explosive flamer -->
   <DMSAC_ExplosiveFlamer.label>爆破噴焰</DMSAC_ExplosiveFlamer.label>
